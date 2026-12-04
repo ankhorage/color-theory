@@ -1,5 +1,23 @@
 # Public API
 
+## ACCENT_TONE_FAMILIES
+
+Kind: `value`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:1:14`
+
+## ACCENT_TONE_TARGETS
+
+Kind: `value`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:48:14`
+
+## AccentToneFamily
+
+Kind: `unknown`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:24:1`
+
 ## assertHexColor
 
 Kind: `function`
@@ -275,6 +293,24 @@ Source: `src/contrast.ts:20:1`
 Kind: `unknown`
 Module: `src/contrast.ts`
 Source: `src/contrast.ts:10:1`
+
+## FOUNDATION_TONE_FAMILIES
+
+Kind: `value`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:14:14`
+
+## FOUNDATION_TONE_TARGETS
+
+Kind: `value`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:61:14`
+
+## FoundationToneFamily
+
+Kind: `unknown`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:25:1`
 
 ## generateColorSwatch
 
@@ -592,6 +628,20 @@ Source: `src/contrast.ts:5:1`
 | contrast | property | `number` | yes |  |
 | foreground | property | `HexColor` | yes |  |
 
+## resolveTonePair
+
+Kind: `function`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:274:1`
+
+Resolve a reviewed tone pair or report that the identifier is not canonical.
+
+### Signatures
+
+- `(id: string) => TonePairDefinition | undefined`
+  - id: `string`
+  - returns: `TonePairDefinition | undefined`
+
 ## selectColorSwatchStep
 
 Kind: `function`
@@ -696,6 +746,12 @@ Kind: `unknown`
 Module: `src/semantics.ts`
 Source: `src/semantics.ts:4:1`
 
+## ThemeMode
+
+Kind: `unknown`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:28:1`
+
 ## ThemeModeColorInput
 
 Kind: `type`
@@ -708,3 +764,55 @@ Source: `src/theme-colors.ts:7:1`
 | --- | --- | --- | --- | --- |
 | harmony | property | `"monochromatic" \| "analogous" \| "complementary" \| "splitComplementary" \| "triadic" \| "tetradic" \| "square"` | yes |  |
 | primaryColor | property | `string` | yes |  |
+
+## TONE_PAIR_CATALOG
+
+Kind: `value`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:266:14`
+
+## TonePairClassification
+
+Kind: `unknown`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:27:1`
+
+## TonePairDefinition
+
+Kind: `type`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:35:1`
+
+### Members
+
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| accent | property | `"jewel" \| "pastel" \| "earthy" \| "muted" \| "vivid" \| "bright" \| "fluorescent" \| "neon" \| "ice" \| "metallic"` | yes |  |
+| accentTarget | property | `ToneTarget` | yes |  |
+| classification | property | `TonePairClassification` | yes |  |
+| constraints | property | `readonly string[]` | yes |  |
+| decorativeFinish | property | `"glow" \| "material" \| undefined` | no |  |
+| flatFallbackTarget | property | `ToneTarget \| undefined` | no |  |
+| foundation | property | `"pastel" \| "ice" \| "neutral-light" \| "muted-light" \| "earthy-light" \| "neutral-dark" \| "jewel-dark"` | yes |  |
+| foundationTarget | property | `ToneTarget` | yes |  |
+| id | property | `"jewel-on-pastel" \| "jewel-on-ice" \| "jewel-on-neutral-light" \| "jewel-on-muted-light" \| "jewel-on-earthy-light" \| "jewel-on-neutral-dark" \| "jewel-on-jewel-dark" \| "pastel-on-pastel" \| "pastel-on-ice" \| "pastel-on-neutral-light" \| "pastel-on-muted-light" \| "pastel-on-earthy-light" \| "pastel-on-neutral-dark" \| "pastel-on-jewel-dark" \| "earthy-on-pastel" \| "earthy-on-ice" \| "earthy-on-neutral-light" \| "earthy-on-muted-light" \| "earthy-on-earthy-light" \| "earthy-on-neutral-dark" \| "earthy-on-jewel-dark" \| "muted-on-pastel" \| "muted-on-ice" \| "muted-on-neutral-light" \| "muted-on-muted-light" \| "muted-on-earthy-light" \| "muted-on-neutral-dark" \| "muted-on-jewel-dark" \| "vivid-on-pastel" \| "vivid-on-ice" \| "vivid-on-neutral-light" \| "vivid-on-muted-light" \| "vivid-on-earthy-light" \| "vivid-on-neutral-dark" \| "vivid-on-jewel-dark" \| "bright-on-pastel" \| "bright-on-ice" \| "bright-on-neutral-light" \| "bright-on-muted-light" \| "bright-on-earthy-light" \| "bright-on-neutral-dark" \| "bright-on-jewel-dark" \| "fluorescent-on-pastel" \| "fluorescent-on-ice" \| "fluorescent-on-neutral-light" \| "fluorescent-on-muted-light" \| "fluorescent-on-earthy-light" \| "fluorescent-on-neutral-dark" \| "fluorescent-on-jewel-dark" \| "neon-on-pastel" \| "neon-on-ice" \| "neon-on-neutral-light" \| "neon-on-muted-light" \| "neon-on-earthy-light" \| "neon-on-neutral-dark" \| "neon-on-jewel-dark" \| "ice-on-pastel" \| "ice-on-ice" \| "ice-on-neutral-light" \| "ice-on-muted-light" \| "ice-on-earthy-light" \| "ice-on-neutral-dark" \| "ice-on-jewel-dark" \| "metallic-on-pastel" \| "metallic-on-ice" \| "metallic-on-neutral-light" \| "metallic-on-muted-light" \| "metallic-on-earthy-light" \| "metallic-on-neutral-dark" \| "metallic-on-jewel-dark"` | yes |  |
+| modes | property | `readonly [ThemeMode]` | yes |  |
+
+## TonePairId
+
+Kind: `unknown`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:26:1`
+
+## ToneTarget
+
+Kind: `type`
+Module: `src/tone-pair-catalog.ts`
+Source: `src/tone-pair-catalog.ts:30:1`
+
+### Members
+
+| Name | Kind | Type | Required | Description |
+| --- | --- | --- | --- | --- |
+| chroma | property | `number` | yes |  |
+| lightness | property | `number` | yes |  |

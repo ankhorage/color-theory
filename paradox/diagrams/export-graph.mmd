@@ -12,6 +12,13 @@ graph LR
   module_src_semantics_ts["src/semantics.ts"]
   module_src_swatches_ts["src/swatches.ts"]
   module_src_theme_colors_ts["src/theme-colors.ts"]
+  module_src_tone_pair_catalog_ts["src/tone-pair-catalog.ts"]
+  export_ACCENT_TONE_FAMILIES["ACCENT_TONE_FAMILIES"]
+  module_src_tone_pair_catalog_ts --> export_ACCENT_TONE_FAMILIES
+  export_ACCENT_TONE_TARGETS["ACCENT_TONE_TARGETS"]
+  module_src_tone_pair_catalog_ts --> export_ACCENT_TONE_TARGETS
+  export_AccentToneFamily["AccentToneFamily"]
+  module_src_tone_pair_catalog_ts --> export_AccentToneFamily
   export_assertHexColor["assertHexColor"]
   module_src_hex_ts --> export_assertHexColor
   export_COLOR_HARMONIES["COLOR_HARMONIES"]
@@ -85,6 +92,12 @@ graph LR
   export_ForegroundSelectionResult -.-> export_ForegroundTiePolicy
   export_ForegroundTiePolicy["ForegroundTiePolicy"]
   module_src_contrast_ts --> export_ForegroundTiePolicy
+  export_FOUNDATION_TONE_FAMILIES["FOUNDATION_TONE_FAMILIES"]
+  module_src_tone_pair_catalog_ts --> export_FOUNDATION_TONE_FAMILIES
+  export_FOUNDATION_TONE_TARGETS["FOUNDATION_TONE_TARGETS"]
+  module_src_tone_pair_catalog_ts --> export_FOUNDATION_TONE_TARGETS
+  export_FoundationToneFamily["FoundationToneFamily"]
+  module_src_tone_pair_catalog_ts --> export_FoundationToneFamily
   export_generateColorSwatch["generateColorSwatch"]
   module_src_swatches_ts --> export_generateColorSwatch
   export_generateColorSwatch -.-> export_ColorSwatch
@@ -169,6 +182,9 @@ graph LR
   export_ReadableForegroundResult["ReadableForegroundResult"]
   module_src_contrast_ts --> export_ReadableForegroundResult
   export_ReadableForegroundResult -.-> export_HexColor
+  export_resolveTonePair["resolveTonePair"]
+  module_src_tone_pair_catalog_ts --> export_resolveTonePair
+  export_resolveTonePair -.-> export_TonePairDefinition
   export_selectColorSwatchStep["selectColorSwatchStep"]
   module_src_selection_ts --> export_selectColorSwatchStep
   export_selectColorSwatchStep -.-> export_ColorContrastContext
@@ -202,5 +218,20 @@ graph LR
   export_ThemeColorInput -.-> export_ThemeModeColorInput
   export_ThemeColorMode["ThemeColorMode"]
   module_src_semantics_ts --> export_ThemeColorMode
+  export_ThemeMode["ThemeMode"]
+  module_src_tone_pair_catalog_ts --> export_ThemeMode
   export_ThemeModeColorInput["ThemeModeColorInput"]
   module_src_theme_colors_ts --> export_ThemeModeColorInput
+  export_TONE_PAIR_CATALOG["TONE_PAIR_CATALOG"]
+  module_src_tone_pair_catalog_ts --> export_TONE_PAIR_CATALOG
+  export_TonePairClassification["TonePairClassification"]
+  module_src_tone_pair_catalog_ts --> export_TonePairClassification
+  export_TonePairDefinition["TonePairDefinition"]
+  module_src_tone_pair_catalog_ts --> export_TonePairDefinition
+  export_TonePairDefinition -.-> export_ThemeMode
+  export_TonePairDefinition -.-> export_TonePairClassification
+  export_TonePairDefinition -.-> export_ToneTarget
+  export_TonePairId["TonePairId"]
+  module_src_tone_pair_catalog_ts --> export_TonePairId
+  export_ToneTarget["ToneTarget"]
+  module_src_tone_pair_catalog_ts --> export_ToneTarget

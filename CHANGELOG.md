@@ -1,5 +1,11 @@
 # @ankhorage/color-theory
 
+## 0.4.0
+
+### Minor Changes
+
+- 5c9d55c: Publish the canonical reusable tone pair catalogue, including its family targets, classifications, constraints, decorative metadata, and resolver API.
+
 ## 0.3.4
 
 ### Patch Changes

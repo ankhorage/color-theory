@@ -1,5 +1,71 @@
 [
   {
+    "name": "ACCENT_TONE_FAMILIES",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "value",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 1,
+      "column": 14
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "ACCENT_TONE_TARGETS",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "value",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 48,
+      "column": 14
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "AccentToneFamily",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 24,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
     "name": "assertHexColor",
     "title": null,
     "description": "Assert that a string is a valid six-digit hex color.",
@@ -956,6 +1022,72 @@
     "sourceLocation": {
       "filePath": "src/contrast.ts",
       "line": 10,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "FOUNDATION_TONE_FAMILIES",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "value",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 14,
+      "column": 14
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "FOUNDATION_TONE_TARGETS",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "value",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 61,
+      "column": 14
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "FoundationToneFamily",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 25,
       "column": 1
     },
     "exportPaths": [
@@ -1962,6 +2094,44 @@
     "structuredRows": []
   },
   {
+    "name": "resolveTonePair",
+    "title": null,
+    "description": "Resolve a reviewed tone pair or report that the identifier is not canonical.",
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "function",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 274,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "TonePairDefinition"
+    ],
+    "signatures": [
+      {
+        "label": "(id: string) => TonePairDefinition | undefined",
+        "parameters": [
+          {
+            "name": "id",
+            "type": "string",
+            "required": true,
+            "description": null
+          }
+        ],
+        "returnType": "TonePairDefinition | undefined",
+        "returnDescription": null
+      }
+    ],
+    "members": [],
+    "structuredRows": []
+  },
+  {
     "name": "selectColorSwatchStep",
     "title": null,
     "description": "Select the swatch step nearest a perceptual target that passes every required contrast context.",
@@ -2316,6 +2486,28 @@
     "structuredRows": []
   },
   {
+    "name": "ThemeMode",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 28,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
     "name": "ThemeModeColorInput",
     "title": null,
     "description": null,
@@ -2346,6 +2538,206 @@
         "name": "primaryColor",
         "kind": "property",
         "type": "string",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "TONE_PAIR_CATALOG",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "value",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 266,
+      "column": 14
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "TonePairClassification",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 27,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "TonePairDefinition",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 35,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "ThemeMode",
+      "TonePairClassification",
+      "ToneTarget"
+    ],
+    "signatures": [],
+    "members": [
+      {
+        "name": "accent",
+        "kind": "property",
+        "type": "\"jewel\" | \"pastel\" | \"earthy\" | \"muted\" | \"vivid\" | \"bright\" | \"fluorescent\" | \"neon\" | \"ice\" | \"metallic\"",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "accentTarget",
+        "kind": "property",
+        "type": "ToneTarget",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "classification",
+        "kind": "property",
+        "type": "TonePairClassification",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "constraints",
+        "kind": "property",
+        "type": "readonly string[]",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "decorativeFinish",
+        "kind": "property",
+        "type": "\"glow\" | \"material\" | undefined",
+        "required": false,
+        "description": null
+      },
+      {
+        "name": "flatFallbackTarget",
+        "kind": "property",
+        "type": "ToneTarget | undefined",
+        "required": false,
+        "description": null
+      },
+      {
+        "name": "foundation",
+        "kind": "property",
+        "type": "\"pastel\" | \"ice\" | \"neutral-light\" | \"muted-light\" | \"earthy-light\" | \"neutral-dark\" | \"jewel-dark\"",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "foundationTarget",
+        "kind": "property",
+        "type": "ToneTarget",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "id",
+        "kind": "property",
+        "type": "\"jewel-on-pastel\" | \"jewel-on-ice\" | \"jewel-on-neutral-light\" | \"jewel-on-muted-light\" | \"jewel-on-earthy-light\" | \"jewel-on-neutral-dark\" | \"jewel-on-jewel-dark\" | \"pastel-on-pastel\" | \"pastel-on-ice\" | \"pastel-on-neutral-light\" | \"pastel-on-muted-light\" | \"pastel-on-earthy-light\" | \"pastel-on-neutral-dark\" | \"pastel-on-jewel-dark\" | \"earthy-on-pastel\" | \"earthy-on-ice\" | \"earthy-on-neutral-light\" | \"earthy-on-muted-light\" | \"earthy-on-earthy-light\" | \"earthy-on-neutral-dark\" | \"earthy-on-jewel-dark\" | \"muted-on-pastel\" | \"muted-on-ice\" | \"muted-on-neutral-light\" | \"muted-on-muted-light\" | \"muted-on-earthy-light\" | \"muted-on-neutral-dark\" | \"muted-on-jewel-dark\" | \"vivid-on-pastel\" | \"vivid-on-ice\" | \"vivid-on-neutral-light\" | \"vivid-on-muted-light\" | \"vivid-on-earthy-light\" | \"vivid-on-neutral-dark\" | \"vivid-on-jewel-dark\" | \"bright-on-pastel\" | \"bright-on-ice\" | \"bright-on-neutral-light\" | \"bright-on-muted-light\" | \"bright-on-earthy-light\" | \"bright-on-neutral-dark\" | \"bright-on-jewel-dark\" | \"fluorescent-on-pastel\" | \"fluorescent-on-ice\" | \"fluorescent-on-neutral-light\" | \"fluorescent-on-muted-light\" | \"fluorescent-on-earthy-light\" | \"fluorescent-on-neutral-dark\" | \"fluorescent-on-jewel-dark\" | \"neon-on-pastel\" | \"neon-on-ice\" | \"neon-on-neutral-light\" | \"neon-on-muted-light\" | \"neon-on-earthy-light\" | \"neon-on-neutral-dark\" | \"neon-on-jewel-dark\" | \"ice-on-pastel\" | \"ice-on-ice\" | \"ice-on-neutral-light\" | \"ice-on-muted-light\" | \"ice-on-earthy-light\" | \"ice-on-neutral-dark\" | \"ice-on-jewel-dark\" | \"metallic-on-pastel\" | \"metallic-on-ice\" | \"metallic-on-neutral-light\" | \"metallic-on-muted-light\" | \"metallic-on-earthy-light\" | \"metallic-on-neutral-dark\" | \"metallic-on-jewel-dark\"",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "modes",
+        "kind": "property",
+        "type": "readonly [ThemeMode]",
+        "required": true,
+        "description": null
+      }
+    ],
+    "structuredRows": []
+  },
+  {
+    "name": "TonePairId",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "unknown",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 26,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [],
+    "structuredRows": []
+  },
+  {
+    "name": "ToneTarget",
+    "title": null,
+    "description": null,
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "type",
+    "modulePath": "src/tone-pair-catalog.ts",
+    "sourceLocation": {
+      "filePath": "src/tone-pair-catalog.ts",
+      "line": 30,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [],
+    "signatures": [],
+    "members": [
+      {
+        "name": "chroma",
+        "kind": "property",
+        "type": "number",
+        "required": true,
+        "description": null
+      },
+      {
+        "name": "lightness",
+        "kind": "property",
+        "type": "number",
         "required": true,
         "description": null
       }
