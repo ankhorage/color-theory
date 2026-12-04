@@ -7,3 +7,4 @@ export * from './semantic-status.js';
 export * from './semantics.js';
 export * from './swatches.js';
 export * from './theme-colors.js';
+export * from './tone-pair-catalog.js';
