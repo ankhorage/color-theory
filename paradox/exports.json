@@ -761,6 +761,56 @@
     "structuredRows": []
   },
   {
+    "name": "composeSourceOver",
+    "title": null,
+    "description": "Compose an opaque source color with an alpha value over an opaque backdrop using normal\n  source-over compositing in RGB, and return the opaque result as a lowercase hex color.\n  Alpha must be a finite number from 0 through 1.",
+    "isReadme": false,
+    "see": [],
+    "security": [],
+    "kind": "function",
+    "modulePath": "src/features/alpha-compositing/composeSourceOver.ts",
+    "sourceLocation": {
+      "filePath": "src/features/alpha-compositing/composeSourceOver.ts",
+      "line": 12,
+      "column": 1
+    },
+    "exportPaths": [
+      "src/index.ts"
+    ],
+    "relatedSymbols": [
+      "HexColor"
+    ],
+    "signatures": [
+      {
+        "label": "(source: HexColor, alpha: number, backdrop: HexColor) => HexColor",
+        "parameters": [
+          {
+            "name": "alpha",
+            "type": "number",
+            "required": true,
+            "description": null
+          },
+          {
+            "name": "backdrop",
+            "type": "HexColor",
+            "required": true,
+            "description": null
+          },
+          {
+            "name": "source",
+            "type": "HexColor",
+            "required": true,
+            "description": null
+          }
+        ],
+        "returnType": "HexColor",
+        "returnDescription": null
+      }
+    ],
+    "members": [],
+    "structuredRows": []
+  },
+  {
     "name": "createDefaultSemanticStatusSwatches",
     "title": null,
     "description": "Generate the canonical default semantic status swatches.",

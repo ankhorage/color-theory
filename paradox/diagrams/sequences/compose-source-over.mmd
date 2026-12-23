@@ -1,0 +1,20 @@
+sequenceDiagram
+  participant participant_assertAlpha as assertAlpha
+  participant participant_blend as blend
+  participant participant_composeSourceOver as composeSourceOver
+  participant participant_formatHex as formatHex
+  participant participant_parseHexColor as parseHexColor
+  participant participant_parseHexColorOrThrow as parseHexColorOrThrow
+  participant participant_toRgb as toRgb
+  participant_composeSourceOver->>participant_assertAlpha: assertAlpha()
+  participant_assertAlpha-->>participant_composeSourceOver: return
+  participant_composeSourceOver->>participant_toRgb: toRgb()
+  participant_toRgb-->>participant_composeSourceOver: return
+  participant_composeSourceOver->>participant_parseHexColorOrThrow: parseHexColorOrThrow()
+  participant_parseHexColorOrThrow->>participant_parseHexColor: parseHexColor()
+  participant_parseHexColor-->>participant_parseHexColorOrThrow: return
+  participant_parseHexColorOrThrow-->>participant_composeSourceOver: return
+  participant_composeSourceOver->>participant_blend: blend()
+  participant_blend-->>participant_composeSourceOver: return
+  participant_composeSourceOver->>participant_formatHex: formatHex()
+  participant_formatHex-->>participant_composeSourceOver: return

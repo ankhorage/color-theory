@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v0.4.0",
+      "value": "v0.5.0",
       "color": "cb3837"
     },
     {
@@ -580,6 +580,16 @@
       ]
     },
     {
+      "path": "src/features/alpha-compositing/composeSourceOver.ts",
+      "isEntrypoint": false,
+      "dependencies": [
+        "src/hex.ts"
+      ],
+      "exports": [
+        "composeSourceOver"
+      ]
+    },
+    {
       "path": "src/harmony.ts",
       "isEntrypoint": false,
       "dependencies": [
@@ -641,6 +651,7 @@
         "ColorSwatchTiePolicy",
         "ColorSwatchWarning",
         "ColorSwatchWarningCode",
+        "composeSourceOver",
         "createDefaultSemanticStatusSwatches",
         "createSemanticStatusSwatches",
         "DARK_SEMANTIC_COLOR_REFERENCES",
@@ -1597,6 +1608,56 @@
       ],
       "relatedSymbols": [],
       "signatures": [],
+      "members": [],
+      "structuredRows": []
+    },
+    {
+      "name": "composeSourceOver",
+      "title": null,
+      "description": "Compose an opaque source color with an alpha value over an opaque backdrop using normal\n  source-over compositing in RGB, and return the opaque result as a lowercase hex color.\n  Alpha must be a finite number from 0 through 1.",
+      "isReadme": false,
+      "see": [],
+      "security": [],
+      "kind": "function",
+      "modulePath": "src/features/alpha-compositing/composeSourceOver.ts",
+      "sourceLocation": {
+        "filePath": "src/features/alpha-compositing/composeSourceOver.ts",
+        "line": 12,
+        "column": 1
+      },
+      "exportPaths": [
+        "src/index.ts"
+      ],
+      "relatedSymbols": [
+        "HexColor"
+      ],
+      "signatures": [
+        {
+          "label": "(source: HexColor, alpha: number, backdrop: HexColor) => HexColor",
+          "parameters": [
+            {
+              "name": "alpha",
+              "type": "number",
+              "required": true,
+              "description": null
+            },
+            {
+              "name": "backdrop",
+              "type": "HexColor",
+              "required": true,
+              "description": null
+            },
+            {
+              "name": "source",
+              "type": "HexColor",
+              "required": true,
+              "description": null
+            }
+          ],
+          "returnType": "HexColor",
+          "returnDescription": null
+        }
+      ],
       "members": [],
       "structuredRows": []
     },
@@ -3643,6 +3704,28 @@
       }
     },
     {
+      "name": "composeSourceOver",
+      "description": "Compose an opaque source color with an alpha value over an opaque backdrop using normal\n  source-over compositing in RGB, and return the opaque result as a lowercase hex color.\n  Alpha must be a finite number from 0 through 1.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/features/alpha-compositing/composeSourceOver.ts",
+        "line": 12,
+        "column": 1
+      }
+    },
+    {
+      "name": "assertAlpha",
+      "description": "Validate an alpha value without clamping it.",
+      "see": [],
+      "security": [],
+      "sourceLocation": {
+        "filePath": "src/features/alpha-compositing/composeSourceOver.ts",
+        "line": 27,
+        "column": 1
+      }
+    },
+    {
       "name": "createHarmonyGenerationDiagnostics",
       "description": "Create diagnostics for the reliability of generated hue relationships.",
       "see": [],
@@ -4171,6 +4254,14 @@
     },
     {
       "kind": "export",
+      "name": "composeSourceOver",
+      "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts",
+      "symbolName": "composeSourceOver",
+      "description": "Compose an opaque source color with an alpha value over an opaque backdrop using normal\n  source-over compositing in RGB, and return the opaque result as a lowercase hex color.\n  Alpha must be a finite number from 0 through 1.",
+      "isReadme": false
+    },
+    {
+      "kind": "export",
       "name": "createDefaultSemanticStatusSwatches",
       "sourcePath": "src/semantic-status.ts",
       "symbolName": "createDefaultSemanticStatusSwatches",
@@ -4327,6 +4418,11 @@
       },
       {
         "fromPath": "src/index.ts",
+        "toPath": "src/features/alpha-compositing/composeSourceOver.ts",
+        "sourcePath": "src/index.ts"
+      },
+      {
+        "fromPath": "src/index.ts",
         "toPath": "src/harmony.ts",
         "sourcePath": "src/index.ts"
       },
@@ -4464,6 +4560,11 @@
         "fromPath": "src/theme-colors.ts",
         "toPath": "src/swatches.ts",
         "sourcePath": "src/theme-colors.ts"
+      },
+      {
+        "fromPath": "src/features/alpha-compositing/composeSourceOver.ts",
+        "toPath": "src/hex.ts",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
       }
     ],
     "calls": [
@@ -4928,6 +5029,42 @@
         "toSymbol": "createTonePairDefinition",
         "callExpression": "createTonePairDefinition",
         "sourcePath": "src/tone-pair-catalog.ts"
+      },
+      {
+        "fromSymbol": "src/features/alpha-compositing/composeSourceOver.ts",
+        "toSymbol": "converter",
+        "callExpression": "converter",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
+      },
+      {
+        "fromSymbol": "composeSourceOver",
+        "toSymbol": "assertAlpha",
+        "callExpression": "assertAlpha",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
+      },
+      {
+        "fromSymbol": "composeSourceOver",
+        "toSymbol": "toRgb",
+        "callExpression": "toRgb",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
+      },
+      {
+        "fromSymbol": "composeSourceOver",
+        "toSymbol": "parseHexColorOrThrow",
+        "callExpression": "parseHexColorOrThrow",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
+      },
+      {
+        "fromSymbol": "composeSourceOver",
+        "toSymbol": "blend",
+        "callExpression": "blend",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
+      },
+      {
+        "fromSymbol": "composeSourceOver",
+        "toSymbol": "formatHex",
+        "callExpression": "formatHex",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
       }
     ],
     "typeReferences": [
@@ -4980,6 +5117,11 @@
         "fromSymbol": "ForegroundSelectionResult",
         "toType": "ForegroundTiePolicy",
         "sourcePath": "src/contrast.ts"
+      },
+      {
+        "fromSymbol": "composeSourceOver",
+        "toType": "HexColor",
+        "sourcePath": "src/features/alpha-compositing/composeSourceOver.ts"
       },
       {
         "fromSymbol": "generateHarmonyRoleColors",

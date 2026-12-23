@@ -1,5 +1,11 @@
 # @ankhorage/color-theory
 
+## 0.5.0
+
+### Minor Changes
+
+- 6186fc9: Add `composeSourceOver(source, alpha, backdrop)` for canonical source-over alpha composition of an opaque color over an opaque backdrop.
+
 ## 0.4.0
 
 ### Minor Changes

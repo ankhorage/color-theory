@@ -2,6 +2,7 @@ graph LR
   module_src_contrast_ts["src/contrast.ts"]
   module_src_culori_fn_ts["src/culori-fn.ts"]
   module_src_culori_ts["src/culori.ts"]
+  module_src_features_alpha_compositing_composeSourceOver_ts["src/features/alpha-compositing/composeSourceOver.ts"]
   module_src_harmony_ts["src/harmony.ts"]
   module_src_hex_ts["src/hex.ts"]
   module_src_index_ts["src/index.ts"]
@@ -15,6 +16,7 @@ graph LR
   module_src_tone_pair_catalog_ts["src/tone-pair-catalog.ts"]
   module_src_contrast_ts --> module_src_hex_ts
   module_src_contrast_ts --> module_src_internal_culori_ts
+  module_src_features_alpha_compositing_composeSourceOver_ts --> module_src_hex_ts
   module_src_harmony_ts --> module_src_hex_ts
   module_src_harmony_ts --> module_src_internal_culori_ts
   module_src_internal_culori_ts --> module_src_hex_ts

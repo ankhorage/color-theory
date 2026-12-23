@@ -212,6 +212,24 @@ Kind: `unknown`
 Module: `src/swatches.ts`
 Source: `src/swatches.ts:12:1`
 
+## composeSourceOver
+
+Kind: `function`
+Module: `src/features/alpha-compositing/composeSourceOver.ts`
+Source: `src/features/alpha-compositing/composeSourceOver.ts:12:1`
+
+Compose an opaque source color with an alpha value over an opaque backdrop using normal
+  source-over compositing in RGB, and return the opaque result as a lowercase hex color.
+  Alpha must be a finite number from 0 through 1.
+
+### Signatures
+
+- `(source: HexColor, alpha: number, backdrop: HexColor) => HexColor`
+  - alpha: `number`
+  - backdrop: `HexColor`
+  - source: `HexColor`
+  - returns: `HexColor`
+
 ## createDefaultSemanticStatusSwatches
 
 Kind: `function`
