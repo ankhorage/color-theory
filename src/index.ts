@@ -1,4 +1,5 @@
 export * from './contrast.js';
+export * from './features/alpha-compositing/composeSourceOver.js';
 export * from './harmony.js';
 export * from './hex.js';
 export * from './neutral.js';
